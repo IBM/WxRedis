@@ -245,7 +245,21 @@ This makes Redis a viable alternative to **Terracotta Caching** for **distribute
 - Extend support for **advanced Redis data types** (Hashes, Lists, Sets, Sorted Sets).  
 - Add **distributed locking** mechanisms (similar to Redisson `RLock`).  
 
-## Contributers
-  - Madhu Madineni
-  - Satyanarayana Reddy Manda
-  - Trinadh Mandalapu
+## Contribution
+
+This is an open-source project and requires community contributions to remain useful. Anyone can contribute to the project in the following ways:
+1. Fork this repository.
+2. Make your enhancements/ changes.
+3. Create a Pull Request.
+4. Finally, development team will evaluate the Pull Request and merge it to the source code.
+
+## Issues / Bugs
+
+In case of Bugs, please create an issue with following details
+1. Version
+2. Detailed description (with images if needed)
+3. Error stacktace (log snippets)
+
+## Disclaimer
+### IBM Public Repository Disclosure
+All content in these repositories including code has been provided by IBM under the associated open source software license and IBM is under no obligation to provide enhancements, updates, or support. IBM developers produced this code as an open source project (not as an IBM product), and IBM makes no assertions as to the level of quality nor security, and will not be maintaining this code going forward.
