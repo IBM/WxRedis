@@ -56,6 +56,7 @@ A helper Java project `redistools.Redis` is included as a jar in WxRedis package
 
 ### Utility Services  
 - `WxRedis.utils:updateGlobalVariable` – Update Global variables residing in WxRedis Packages. Reason for having this service is to update the package global variables in webMethods Integration IPaaS if the package is needed for CloudRuntime.
+	- **Note**: updateGlobalVariable service works only with wMv11.1 and IWHI ( its not compatible with wMv10.15)
 ---
 
 ## Summary  
@@ -99,7 +100,8 @@ This makes Redis a viable alternative to **Terracotta Caching** for **distribute
  		- Package -> WxRedis
 		- Key 	  -> redisHost
 		- Value   -> localhost	
-- For TLS/1-waySSL only redis.truststoreAlias is needed, if mTLS/2-waySSL all store related variables are needed.	  
+- For 1-waySSL/2WaySSL redisUseSSL should be true else it should be false.
+- For TLS/1-waySSL only redistruststoreAlias is needed; if mTLS/2-waySSL all store-related variables are mandatory, such as redistruststoreAlias, redisKeystoreAlias, redisKeystorePassword, redisKeystoreKeyAliasPassword. 
 ---
 ### `WxRedis.services.cache:getCacheEntity`
 - **Description:** Fetch a single cache entry by key.  
@@ -237,7 +239,8 @@ This makes Redis a viable alternative to **Terracotta Caching** for **distribute
   - `isSecure`  *(String)* → `true` or `false` (if it's a password, then `true` else `false`)
 - **Outputs:**
   - `status` *(String)* → `success` or `failed`.
-
+    
+- **Note**: updateGlobalVariable service works only with wMv11.1 and later versions and IWHI (its not compatible with wMv10.15)
 ---
 ## Improvements Roadmap  
 - Current implementation connects to **one Redis server per JVM instance**.  
